@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.https": {
+        "enable": true,
+        "cert": "/home/adminm/Plocha/nodejs-youtube/client/https/client.pem",
+        "key": "/home/adminm/Plocha/nodejs-youtube/client/https/client.key",
+        "passphrase": "heslo"
+    }
+}
